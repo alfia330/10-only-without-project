@@ -1,5 +1,5 @@
 ﻿using System;
-using BankApp; 
+using BankApp;
 
 class Program
 {
@@ -13,6 +13,6 @@ class Program
         AccountFactory.CloseAccount(b);
         Console.WriteLine($"Счет {b} закрыт");
 
-        Console.ReadLine(); 
+        Console.ReadLine();
     }
 }
